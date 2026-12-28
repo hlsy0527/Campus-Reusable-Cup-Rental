@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>林同學個人設定 — CupShare 循杯</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0f9d7db0a2a0403c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#226962',
+        'warning': '#B45309',
+        'light-primary': '#973311',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A27',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#226962',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ABEFE6',
+        'light-on-secondary-container': '#2A6F68',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00769B',
+        'light-on-tertiary-container': '#E1F3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#FCDCD3',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DEC0B8',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5E1600',
+        'dark-primary-container': '#B84A27',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#90D3CA',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#00534C',
+        'dark-on-secondary-container': '#82C4BC',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#00769B',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#A53C1A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Instrument+Sans:wght@500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "DM Sans", "Noto Sans TC", sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: "Instrument Sans", "Noto Sans TC", sans-serif;
+    }
+    .font-mono {
+      font-family: "DM Mono", monospace;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Contextual Task Flow Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <a href="../home/Home.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="返回首頁" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">個人與系統設定</h1>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">CupShare 循杯 · 校園借還偏好</p>
+        </div>
+      </div>
+
+      <span id="save-status" data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">已儲存</span>
+    </header>
+
+    <!-- Main Settings Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-12 flex flex-col gap-gutter-lg">
+
+      <!-- Identity Block at Top -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg">林</span>
+          </div>
+          <div class="min-w-0">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">林同學</h2>
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">B11209042 · 資管系</p>
+          </div>
+        </div>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2.5 py-1 rounded-full shrink-0">
+          學生證已綁定
+        </span>
+      </article>
+
+      <!-- Section 1: Default Rental Preferences -->
+      <section aria-labelledby="pref-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="pref-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">預設預約偏好</h2>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg divide-y divide-light-surface-container overflow-hidden">
+          <!-- Default Station Row -->
+          <button type="button" id="pref-station-btn" class="w-full p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">location_on</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">預設取杯站點</p>
+                <p id="pref-station-val" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">綜合教學大樓 A 區</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary shrink-0">切換</span>
+          </button>
+
+          <!-- Default Cup Size Row -->
+          <button type="button" id="pref-cup-btn" class="w-full p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">local_cafe</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">常用環保杯型</p>
+                <p id="pref-cup-val" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">500ml 隔熱不鏽鋼杯</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary shrink-0">切換</span>
+          </button>
+
+          <!-- Default Hold Duration Row -->
+          <button type="button" id="pref-hold-btn" class="w-full p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">timer</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">預設保留時長</p>
+                <p id="pref-hold-val" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">30 分鐘（逾時自動釋出）</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary shrink-0">切換</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 2: Notifications -->
+      <section aria-labelledby="notif-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="notif-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">提醒與通知</h2>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg divide-y divide-light-surface-container overflow-hidden">
+          <!-- Toggle 1 -->
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="min-w-0">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">預約保留倒數提醒</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">取杯截止前 10 分鐘推播通知</p>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="預約保留倒數提醒" class="toggle-switch w-12 h-7 rounded-full bg-light-primary p-1 transition-colors duration-state-change ease-state-change flex items-center justify-end shrink-0">
+              <span class="w-5 h-5 rounded-full bg-light-on-primary"></span>
+            </button>
+          </div>
+
+          <!-- Toggle 2 -->
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="min-w-0">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">歸還期限到期提醒</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">借用第 6 天與到期當日提醒歸還</p>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="歸還期限到期提醒" class="toggle-switch w-12 h-7 rounded-full bg-light-primary p-1 transition-colors duration-state-change ease-state-change flex items-center justify-end shrink-0">
+              <span class="w-5 h-5 rounded-full bg-light-on-primary"></span>
+            </button>
+          </div>
+
+          <!-- Toggle 3 -->
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="min-w-0">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">站點補杯即時通知</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">預設站點缺杯補滿時通知我</p>
+            </div>
+            <button type="button" role="switch" aria-checked="false" aria-label="站點補杯即時通知" class="toggle-switch w-12 h-7 rounded-full bg-light-surface-container-highest p-1 transition-colors duration-state-change ease-state-change flex items-center justify-start shrink-0">
+              <span class="w-5 h-5 rounded-full bg-light-on-surface-variant"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Quota Info & Isolated Account Action -->
+      <section aria-labelledby="account-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="account-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">借用規範與帳號</h2>
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-1">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums text-balance">目前借用額度：同時最多 2 個（免費 7 天，免押金）</p>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">校內任一智慧櫃皆可甲借乙還，歸還前請簡單沖洗。</p>
+        </div>
+
+        <button type="button" id="unbind-btn" class="mt-gutter-sm w-full py-3 px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-error font-label text-label-lg hover:bg-light-error-container hover:text-light-on-error-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">解除學生證綁定</span>
+        </button>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const stations = ["綜合教學大樓 A 區", "學生餐廳入口", "總圖書館 B1", "管理學院中庭"];
+      const cups = ["500ml 隔熱不鏽鋼杯", "660ml 手搖大杯", "350ml 輕巧隨行杯"];
+      const holds = ["30 分鐘（逾時自動釋出）", "15 分鐘（快速取杯）"];
+
+      let stIdx = 0;
+      let cupIdx = 0;
+      let holdIdx = 0;
+
+      const saveStatus = document.getElementById("save-status");
+      function flashSaved() {
+        saveStatus.textContent = "已更新";
+      }
+
+      document.getElementById("pref-station-btn").addEventListener("click", function () {
+        stIdx = (stIdx + 1) % stations.length;
+        document.getElementById("pref-station-val").textContent = stations[stIdx];
+        flashSaved();
+      });
+
+      document.getElementById("pref-cup-btn").addEventListener("click", function () {
+        cupIdx = (cupIdx + 1) % cups.length;
+        document.getElementById("pref-cup-val").textContent = cups[cupIdx];
+        flashSaved();
+      });
+
+      document.getElementById("pref-hold-btn").addEventListener("click", function () {
+        holdIdx = (holdIdx + 1) % holds.length;
+        document.getElementById("pref-hold-val").textContent = holds[holdIdx];
+        flashSaved();
+      });
+
+      document.querySelectorAll(".toggle-switch").forEach(function (sw) {
+        sw.addEventListener("click", function () {
+          const isOn = sw.getAttribute("aria-checked") === "true";
+          const next = !isOn;
+          sw.setAttribute("aria-checked", next ? "true" : "false");
+          const knob = sw.firstElementChild;
+          if (next) {
+            sw.className = "toggle-switch w-12 h-7 rounded-full bg-light-primary p-1 transition-colors duration-state-change ease-state-change flex items-center justify-end shrink-0";
+            knob.className = "w-5 h-5 rounded-full bg-light-on-primary";
+          } else {
+            sw.className = "toggle-switch w-12 h-7 rounded-full bg-light-surface-container-highest p-1 transition-colors duration-state-change ease-state-change flex items-center justify-start shrink-0";
+            knob.className = "w-5 h-5 rounded-full bg-light-on-surface-variant";
+          }
+          flashSaved();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

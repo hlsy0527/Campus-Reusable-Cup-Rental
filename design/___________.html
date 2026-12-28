@@ -1,0 +1,519 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>站點地圖與即時庫存查詢 — CupShare 循杯</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0f9d7db0a2a0403c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#226962',
+        'warning': '#B45309',
+        'light-primary': '#973311',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A27',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#226962',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ABEFE6',
+        'light-on-secondary-container': '#2A6F68',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00769B',
+        'light-on-tertiary-container': '#E1F3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#FCDCD3',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DEC0B8',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5E1600',
+        'dark-primary-container': '#B84A27',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#90D3CA',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#00534C',
+        'dark-on-secondary-container': '#82C4BC',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#00769B',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#A53C1A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Instrument+Sans:wght@500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: "DM Sans", "Noto Sans TC", sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: "Instrument Sans", "Noto Sans TC", sans-serif;
+    }
+    .font-mono {
+      font-family: "DM Mono", monospace;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Sticky App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin pt-3 pb-3 flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">站點地圖與庫存</h1>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">CupShare 循杯 · 校內 4 站即時同步</p>
+        </div>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full tabular-nums shrink-0">
+          總餘杯 94 個
+        </span>
+      </div>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar" role="radiogroup" aria-label="站點篩選條件">
+        <!-- COMPONENT: chip-action-selected -->
+        <button data-component-id="chip-action-selected" data-component-type="chip" data-component-variant="action" type="button" data-filter="all" aria-pressed="true" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">全部站點</span>
+        </button>
+
+        <!-- COMPONENT: chip-action -->
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-filter="nearest" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-md">步行 5 分內</span>
+        </button>
+
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-filter="large-cup" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-md">660ml 充足</span>
+        </button>
+
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-filter="late-hours" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-md">21:00 後開放</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-24 flex flex-col gap-gutter-md">
+
+      <!-- Interactive Campus Map Card -->
+      <section aria-label="校園站點地圖" class="relative w-full h-56 rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+        <!-- Vector Campus Map Background -->
+        <svg viewBox="0 0 360 220" class="w-full h-full" aria-hidden="true">
+          <!-- Campus Lawn & Pathways -->
+          <rect width="360" height="220" fill="#F6F3EF"></rect>
+          <path d="M0 115 Q 110 105, 180 118 T 360 110" fill="none" stroke="#EAE8E4" stroke-width="14" stroke-linecap="round"></path>
+          <path d="M175 0 Q 182 95, 170 220" fill="none" stroke="#EAE8E4" stroke-width="12" stroke-linecap="round"></path>
+          <path d="M60 45 L 295 175" fill="none" stroke="#EAE8E4" stroke-width="8" stroke-linecap="round"></path>
+          <!-- Campus Buildings -->
+          <rect x="34" y="28" width="76" height="44" rx="8" fill="#EAE8E4" stroke="#DEC0B8" stroke-width="1"></rect>
+          <rect x="225" y="24" width="88" height="48" rx="8" fill="#EAE8E4" stroke="#DEC0B8" stroke-width="1"></rect>
+          <rect x="42" y="142" width="84" height="48" rx="8" fill="#EAE8E4" stroke="#DEC0B8" stroke-width="1"></rect>
+          <rect x="232" y="140" width="86" height="46" rx="8" fill="#EAE8E4" stroke="#DEC0B8" stroke-width="1"></rect>
+          <!-- Central Plaza Circle -->
+          <circle cx="176" cy="114" r="22" fill="#F0EDE9" stroke="#DEC0B8" stroke-width="1"></circle>
+        </svg>
+
+        <!-- Current User Location Dot -->
+        <div class="absolute left-[47%] top-[49%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center pointer-events-none">
+          <span class="w-3.5 h-3.5 rounded-full bg-light-secondary border-2 border-light-surface-container-lowest"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface bg-light-surface-container-lowest/90 px-1.5 py-0.5 rounded-sm mt-0.5">目前位置</span>
+        </div>
+
+        <!-- Station Pin 1: 綜合教學大樓 A 區 (Selected by default) -->
+        <button type="button" data-pin-id="building-a" aria-label="選擇綜合教學大樓 A 區，剩 22 個" class="map-pin absolute left-[20%] top-[24%] -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md tabular-nums transition-transform duration-state-change ease-state-change scale-105">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">local_cafe</span>
+          <span data-design-text-token="label-md">22</span>
+        </button>
+
+        <!-- Station Pin 2: 學生餐廳入口 -->
+        <button type="button" data-pin-id="cafeteria" aria-label="選擇學生餐廳入口，剩 32 個" class="map-pin absolute left-[75%] top-[22%] -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md tabular-nums transition-transform duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[14px] text-light-secondary" aria-hidden="true">local_cafe</span>
+          <span data-design-text-token="label-md">32</span>
+        </button>
+
+        <!-- Station Pin 3: 總圖書館 B1 -->
+        <button type="button" data-pin-id="library" aria-label="選擇總圖書館 B1，剩 21 個" class="map-pin absolute left-[23%] top-[74%] -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md tabular-nums transition-transform duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[14px] text-light-secondary" aria-hidden="true">local_cafe</span>
+          <span data-design-text-token="label-md">21</span>
+        </button>
+
+        <!-- Station Pin 4: 管理學院中庭 -->
+        <button type="button" data-pin-id="management" aria-label="選擇管理學院中庭，剩 19 個" class="map-pin absolute left-[76%] top-[73%] -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md tabular-nums transition-transform duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[14px] text-light-secondary" aria-hidden="true">local_cafe</span>
+          <span data-design-text-token="label-md">19</span>
+        </button>
+      </section>
+
+      <!-- Selected Station Detail & Cup Breakdown Card -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-0.5">
+            <h2 id="detail-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">綜合教學大樓 A 區</h2>
+            <p id="detail-meta" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums text-balance">一樓大廳電梯旁 · 步行 3 分鐘 · 開放至 21:30</p>
+          </div>
+          <span id="detail-total" data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2.5 py-1 rounded-full tabular-nums shrink-0">
+            剩 22 個
+          </span>
+        </header>
+
+        <!-- 3-Column Cup Inventory Breakdown -->
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <div class="bg-light-surface-container-low rounded p-2.5 flex flex-col items-center gap-0.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">350ml 輕巧</span>
+            <span id="stock-350" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">6 個</span>
+          </div>
+          <div class="bg-light-surface-container-low rounded p-2.5 flex flex-col items-center gap-0.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">500ml 隔熱</span>
+            <span id="stock-500" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">12 個</span>
+          </div>
+          <div class="bg-light-surface-container-low rounded p-2.5 flex flex-col items-center gap-0.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">660ml 大杯</span>
+            <span id="stock-660" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">4 個</span>
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">可保留 30 分鐘</span>
+          <!-- COMPONENT: button-primary -->
+          <button id="reserve-station-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-2.5 rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">前往預約此站</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- All Campus Stations List -->
+      <section aria-labelledby="all-stations-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 id="all-stations-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">各站點即時餘杯</h2>
+          <span id="list-count" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">顯示 4 個站點</span>
+        </div>
+
+        <div id="station-list" class="grid grid-cols-1 gap-gutter-sm">
+          <!-- Station Row 1 -->
+          <!-- COMPONENT: card-interactive-selected -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-selected" data-component-type="card" data-component-variant="interactive" data-station-row="building-a" aria-pressed="true" class="station-row w-full bg-light-surface-container-low border-2 border-light-primary rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">綜合教學大樓 A 區</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">步行 3 分鐘 · 開放至 21:30</p>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums shrink-0">剩 22 個</span>
+          </div>
+
+          <!-- Station Row 2 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-station-row="cafeteria" aria-pressed="false" class="station-row w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">學生餐廳入口</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">步行 5 分鐘 · 開放至 20:00</p>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums shrink-0">剩 32 個</span>
+          </div>
+
+          <!-- Station Row 3 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-station-row="library" aria-pressed="false" class="station-row w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">總圖書館 B1</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">步行 6 分鐘 · 開放至 22:00</p>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums shrink-0">剩 21 個</span>
+          </div>
+
+          <!-- Station Row 4 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-station-row="management" aria-pressed="false" class="station-row w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">管理學院中庭</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">步行 8 分鐘 · 開放至 19:30</p>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums shrink-0">剩 19 個</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-2 grid grid-cols-4 gap-gutter-xs">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center py-1 rounded text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">首頁</span>
+      </a>
+      <a href="#station-map" class="flex flex-col items-center justify-center py-1 rounded text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">map</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">站點地圖</span>
+      </a>
+      <a href="../reserve-cup/ReserveCup.html" class="flex flex-col items-center justify-center py-1 rounded text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_cafe</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">預約取杯</span>
+      </a>
+      <a href="../my-cups/MyCups.html" class="flex flex-col items-center justify-center py-1 rounded text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">qr_code_scanner</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">我的杯子</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const stations = {
+        "building-a": {
+          name: "綜合教學大樓 A 區",
+          meta: "一樓大廳電梯旁 · 步行 3 分鐘 · 開放至 21:30",
+          total: 22,
+          stocks: { s350: 6, s500: 12, s660: 4 },
+          tags: ["nearest", "late-hours"]
+        },
+        "cafeteria": {
+          name: "學生餐廳入口",
+          meta: "自助餐檯左側 · 步行 5 分鐘 · 開放至 20:00",
+          total: 32,
+          stocks: { s350: 9, s500: 15, s660: 8 },
+          tags: ["nearest", "large-cup"]
+        },
+        "library": {
+          name: "總圖書館 B1",
+          meta: "自習室飲水機旁 · 步行 6 分鐘 · 開放至 22:00",
+          total: 21,
+          stocks: { s350: 11, s500: 7, s660: 3 },
+          tags: ["late-hours"]
+        },
+        "management": {
+          name: "管理學院中庭",
+          meta: "咖啡吧台旁循環櫃 · 步行 8 分鐘 · 開放至 19:30",
+          total: 19,
+          stocks: { s350: 4, s500: 10, s660: 5 },
+          tags: ["large-cup"]
+        }
+      };
+
+      let selectedId = "building-a";
+
+      const detailName = document.getElementById("detail-name");
+      const detailMeta = document.getElementById("detail-meta");
+      const detailTotal = document.getElementById("detail-total");
+      const stock350 = document.getElementById("stock-350");
+      const stock500 = document.getElementById("stock-500");
+      const stock660 = document.getElementById("stock-660");
+      const listCount = document.getElementById("list-count");
+      const reserveBtn = document.getElementById("reserve-station-btn");
+
+      const mapPins = document.querySelectorAll(".map-pin");
+      const stationRows = document.querySelectorAll(".station-row");
+      const filterChips = document.querySelectorAll(".filter-chip");
+
+      function selectStation(id) {
+        selectedId = id;
+        const st = stations[id];
+        detailName.textContent = st.name;
+        detailMeta.textContent = st.meta;
+        detailTotal.textContent = "剩 " + st.total + " 個";
+        stock350.textContent = st.stocks.s350 + " 個";
+        stock500.textContent = st.stocks.s500 + " 個";
+        stock660.textContent = st.stocks.s660 + " 個";
+
+        mapPins.forEach(function (pin) {
+          const active = pin.getAttribute("data-pin-id") === id;
+          const icon = pin.querySelector(".material-symbols-outlined");
+          if (active) {
+            pin.className = "map-pin absolute " + getPinPosClass(pin.getAttribute("data-pin-id")) + " -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md tabular-nums transition-transform duration-state-change ease-state-change scale-105";
+            if (icon) icon.className = "material-symbols-outlined text-[14px]";
+          } else {
+            pin.className = "map-pin absolute " + getPinPosClass(pin.getAttribute("data-pin-id")) + " -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md tabular-nums transition-transform duration-state-change ease-state-change hover:bg-light-surface-container";
+            if (icon) icon.className = "material-symbols-outlined text-[14px] text-light-secondary";
+          }
+        });
+
+        stationRows.forEach(function (row) {
+          const active = row.getAttribute("data-station-row") === id;
+          row.setAttribute("aria-pressed", active ? "true" : "false");
+          row.setAttribute("data-component-id", active ? "card-interactive-selected" : "card-interactive-2");
+          row.className = active
+            ? "station-row w-full bg-light-surface-container-low border-2 border-light-primary rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change"
+            : "station-row w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low";
+        });
+      }
+
+      function getPinPosClass(id) {
+        if (id === "building-a") return "left-[20%] top-[24%]";
+        if (id === "cafeteria") return "left-[75%] top-[22%]";
+        if (id === "library") return "left-[23%] top-[74%]";
+        return "left-[76%] top-[73%]";
+      }
+
+      mapPins.forEach(function (pin) {
+        pin.addEventListener("click", function () {
+          selectStation(pin.getAttribute("data-pin-id"));
+        });
+      });
+
+      stationRows.forEach(function (row) {
+        row.addEventListener("click", function () {
+          selectStation(row.getAttribute("data-station-row"));
+        });
+        row.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            selectStation(row.getAttribute("data-station-row"));
+          }
+        });
+      });
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          const filter = chip.getAttribute("data-filter");
+          filterChips.forEach(function (c) {
+            const active = c === chip;
+            c.setAttribute("aria-pressed", active ? "true" : "false");
+            c.setAttribute("data-component-id", active ? "chip-action-selected" : "chip-action");
+            c.className = active
+              ? "filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change"
+              : "filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low";
+          });
+
+          let visibleCount = 0;
+          let firstVisible = null;
+          stationRows.forEach(function (row) {
+            const id = row.getAttribute("data-station-row");
+            const show = filter === "all" || stations[id].tags.indexOf(filter) !== -1;
+            if (show) {
+              row.classList.remove("hidden");
+              visibleCount++;
+              if (!firstVisible) firstVisible = id;
+            } else {
+              row.classList.add("hidden");
+            }
+          });
+          listCount.textContent = "顯示 " + visibleCount + " 個站點";
+          if (firstVisible && stations[selectedId].tags.indexOf(filter) === -1 && filter !== "all") {
+            selectStation(firstVisible);
+          }
+        });
+      });
+
+      reserveBtn.addEventListener("click", function () {
+        window.location.href = "../reserve-cup/ReserveCup.html";
+      });
+    })();
+  </script>
+
+
+</body></html>
